@@ -48,7 +48,7 @@ func getSdkTargets() -> [Target] {
             checksum: "02cdae07b6da097391f4048f8c68dd87221acbcf8e78179f66f89a3d1b446120"
         ),
         .binaryTarget(
-            name: "Collections",
+            name: "ReclaimVendedCollections",
             url: "https://reclaim-inapp-sdk.s3.ap-south-1.amazonaws.com/ios/0.36.0/BinaryTargets/Collections.zip",
             checksum: "e8ad837774dc61e382ba9c50c14fbd27c6ded5acd76273a622bdd0087d5c1612"
         ),
@@ -88,7 +88,7 @@ func getSdkTargets() -> [Target] {
             checksum: "43b70198a5815e4a1af8b4434989c3390793f8bac57b54eb2ee41ffd190b380e"
         ),
         .binaryTarget(
-            name: "InternalCollectionsUtilities",
+            name: "ReclaimVendedInternalCollectionsUtilities",
             url: "https://reclaim-inapp-sdk.s3.ap-south-1.amazonaws.com/ios/0.36.0/BinaryTargets/InternalCollectionsUtilities.zip",
             checksum: "82c68d9b6a48c0fe896ac1afeb37bb0ff55d2d826c4ae0145f0fb13d3e16bc23"
         ),
